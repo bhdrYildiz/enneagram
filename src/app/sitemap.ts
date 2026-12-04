@@ -48,6 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog/mizac-ve-sinav-motivasyonu",
     "/blog/insan-kendine-en-cok-hangi-konuda-yalan-soyler",
     "/blog/dogru-olmaya-calisirken-kendime-haksizlik-ediyorum/",
+    "/blog/sevginin-anatomisi-her-insan-ayni-sekilde-mi-sever",
 
     "/iletisim",
   ];

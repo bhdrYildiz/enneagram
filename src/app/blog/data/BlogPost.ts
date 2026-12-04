@@ -838,6 +838,7 @@ Belki de bu sorunun cevabı, uzun zamandır başkalarına göstermeye çalışt�
             "Kendimizi bulmaya çalışırken başkalarının beklentileri arasında kendi sesimizden uzaklaşabilir miyiz? Kendine yaklaşmanın yollarını keşfedin.",
         coverImage: "/insan.jpeg",
         publishedAt: "2026-11-13",
+        author: "Büşra Atabey",
         categories: ["İnsanın Saklı Cümlesi", "Kişisel Gelişim"],
         tags: ["Kendini Tanıma", "Kişisel Farkındalık", "Öz Değer", "İç Ses", "Kişisel Gelişim"],
         content: `# İnsanın Saklı Cümlesi
@@ -988,7 +989,6 @@ Kendini en çok hangi durumlarda kendinden uzaklaşmış hissediyorsun?
 
 Belki de bu soruya vereceğin cevap, kendine yaklaşmanın ilk adımıdır.`,
     },
-
     {
         slug: "ruhun-arsivi-baglilik-vedalasma-ve-mizaclarin-dunyasi",
         title: "Ruhun Arşivi: Bağlılık, Vedalaşma ve Mizaçların Dünyası",
@@ -1093,6 +1093,116 @@ Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational B
 Boss, P. (2016). The Context and Process of Theory Development: The Story of Ambiguous Loss. Journal of Family Theory & Review, 8(3), 269–286.
 
 Rusbult, C. E. (1980). Commitment and Satisfaction in Romantic Associations: A Test of the Investment Model. Journal of Experimental Social Psychology, 16(2), 172–186.`,
+    },
+    {
+        slug: "sevginin-anatomisi-her-insan-ayni-sekilde-mi-sever",
+        title: "Sevginin Anatomisi: Her İnsan Aynı Şekilde mi Sever?",
+        excerpt:
+            "Sevgi herkes için aynı anlama mı gelir? Sternberg’in Üçgen Sevgi Kuramı ve Enneagram perspektifiyle sevginin farklı ifade biçimlerini keşfedin.",
+        coverImage: "/blog6.jpeg",
+        publishedAt: "2026-12-04",
+        author: "Kübra Merve Marhan",
+        categories: ["Enneagram ve Mizaç", "İlişkiler"],
+        tags: [
+            "Sevgi",
+            "İlişkiler",
+            "Enneagram",
+            "Mizaç",
+            "Duygusal Farkındalık",
+            "Sternberg",
+        ],
+        content: `# Sevginin Anatomisi: Her İnsan Aynı Şekilde mi Sever?
+
+Sevgi, insanlığın ortak duygularından biri olmasına rağmen herkesin dünyasında farklı bir anlam taşır. Bir insan için sevilmek anlaşılmak, bir başkası için güven duymak, bir diğeri için ise olduğu hâliyle kabul edilmek anlamına gelir.
+
+Aynı duyguyu farklı biçimlerde ifade eder, farklı davranışlarla görünür kılar ve farklı beklentilerle karşılarız. İlişkilerde yaşadığımız anlaşmazlıkların bir kısmı da sevginin yokluğundan değil, ifade ediliş biçimiyle algılanış biçimi arasındaki farklılıktan kaynaklanabilir.
+
+Psikolog Robert Sternberg, 1986 yılında ortaya koyduğu Üçgen Sevgi Kuramı’nda sevgiyi üç temel bileşen üzerinden açıklar:
+
+- **Yakınlık:** Duygusal bağ kurmak, anlaşılmak ve kendini açabilmek.
+- **Tutku:** Çekim, heyecan ve romantik arzu.
+- **Karar ve bağlılık:** Sevmeyi seçmek ve ilişkinin devamlılığı için sorumluluk almak.
+
+Bu bileşenlerin farklı düzeylerde bir araya gelmesi, farklı sevgi biçimlerini oluşturur. Özellikle romantik ilişkileri açıklayan bu kuram, sevginin yalnızca hissedilen bir duygu olmadığını; düşünsel, duygusal ve davranışsal boyutları da içerdiğini ortaya koyar.
+
+Ancak sevginin yapısını anlamak kadar, onu deneyimleyen insanın yapısını anlamak da önemlidir.
+
+Bu noktada Enneagram mizaç modeli, sevginin bireysel farklılıklar temelinde nasıl deneyimlendiğini ve ifade edildiğini anlamaya yönelik farklı bir bakış açısı sunar.
+
+Enneagram, insan davranışlarını yalnızca görünen tutumlar üzerinden değil, bu tutumların altında yatan temel motivasyonlar, ihtiyaçlar ve korkular üzerinden anlamlandırmaya çalışan bir kişilik modelidir.
+
+Sternberg’in sevgi kuramından bağımsız olarak Enneagram perspektifinden baktığımızda sevginin, bireyin mizaç özelliklerine göre farklı anlamlar ve ifade biçimleri kazanabileceğini değerlendirebiliriz.
+
+## Eylem Merkezi: Sevginin Davranışlara Yansıması
+
+**Mizaç 8:** Sevgisini koruyarak, sahip çıkarak ve sevdiklerinin yanında güçlü bir şekilde durarak gösterebilir. Güven, dürüstlük ve karşılıklı saygı, ilişkilerinde önemli bir yer tutar.
+
+**Mizaç 9:** Sevgisini kabul ederek, huzurlu bir alan oluşturarak ve karşısındaki kişiye eşlik ederek ifade edebilir. Çatışmaların yoğunlaşması, duygusal olarak geri çekilmesine neden olabilir.
+
+**Mizaç 1:** Sevgisini sorumluluk alarak, emek vererek ve sevdiklerinin hayatını iyileştirmeye çalışarak gösterebilir. Ancak bu iyileştirme çabası, zaman zaman karşı taraf tarafından eleştiri olarak algılanabilir.
+
+## Duygu Merkezi: Sevginin Duygusal Bağlara Yansıması
+
+**Mizaç 2:** Sevgisini ilgi göstererek, ihtiyaçları fark ederek ve destek sunarak ifade edebilir. Kurduğu ilişkilerde sevildiğini ve değer gördüğünü hissetmek önemli olabilir.
+
+**Mizaç 3:** Sevgisini çaba göstererek, ortak hedefler oluşturarak ve sevdiklerinin başarılarını destekleyerek ortaya koyabilir. Başarılarından ve ortaya koyduğu performanstan bağımsız olarak değer görmek, ilişkilerinde önemli bir ihtiyaç olabilir.
+
+**Mizaç 4:** Sevgiyi duygusal derinlik, özgünlük ve anlam üzerinden deneyimleyebilir. Anlaşılmak ve kendine özgü yönleriyle kabul edilmek, ilişkilerinde önemli bir yer tutabilir.
+
+## Düşünce Merkezi: Sevginin Düşünce ve Anlam Dünyasına Yansıması
+
+**Mizaç 5:** Sevgisini bilgisini, zamanını ve kişisel alanını paylaşarak gösterebilir. Bireysel sınırlarına saygı duyulması, karşısındaki kişiyle yakınlık kurmasını kolaylaştırabilir.
+
+**Mizaç 6:** Sevgisini sadakat, güvenilirlik ve zor zamanlarda sevdiklerinin yanında olma üzerinden ifade edebilir. İlişkilerinde tutarlılık, güven ve karşılıklı bağlılık ön plana çıkabilir.
+
+**Mizaç 7:** Sevgisini ortak deneyimler, neşe, keşif ve yeni olasılıklar üzerinden gösterebilir. Birlikte geçirilen zamanın canlılığı ve bireysel özgürlük alanının korunması önem taşıyabilir.
+
+Bu açıklamalar, Enneagram mizaç modeli çerçevesinde yapılan yorumlardır ve kesin kişilik hükümleri olarak değerlendirilmemelidir. Her insanın yaşam deneyimleri, bağlanma biçimi, gelişim düzeyi ve içinde bulunduğu koşullar, sevgiyi deneyimleme ve ifade etme biçimini etkiler.
+
+## Seviyoruz, Peki Neden Sevilmediğimizi Hissediyoruz?
+
+Bir ebeveyn, çocuğunun geleceğini düşünerek sürekli onun eksiklerini tamamlamaya çalışabilir. Çocuk ise bu davranışı, olduğu hâliyle yeterli görülmediği şeklinde yorumlayabilir.
+
+Bir eş, ailesinin bütün sorumluluklarını üstlenerek sevgisini gösterirken diğer eş, duygusal paylaşımın eksikliğinden dolayı kendisini yalnız hissedebilir.
+
+Bir arkadaş, karşısındaki kişinin sorunlarına çözüm üretmeye çalışırken o kişi yalnızca dinlenmeye ve anlaşılmaya ihtiyaç duyabilir.
+
+Bu örneklerde yaşanan sorun, her zaman sevginin eksikliğinden kaynaklanmaz. Bazen sevginin ifade edilme biçimi ile karşı tarafın sevgiyi hissetme biçimi arasındaki farklılık, ilişkide duygusal bir mesafe oluşturabilir.
+
+İlişkilerde önemli olan yalnızca ne kadar sevdiğimiz değil, sevgimizin karşı tarafta nasıl bir karşılık bulduğunu da anlayabilmektir.
+
+## Mizaç Farkındalığı ve Sevginin Dili
+
+Mizaç farkındalığı, insanları kategorilere ayırmak için değil, bireysel farklılıkların altında yatan ihtiyaçları anlayabilmek için kullanılmalıdır.
+
+Kendi mizacımızı tanımak, sevgiyi hangi davranışlarla ifade ettiğimizi ve ilişkilerimizde hangi beklentilere sahip olduğumuzu fark etmemize yardımcı olabilir. Karşımızdaki insanın mizacını anlamaya çalışmak ise onun duygusal dünyasına ve ihtiyaçlarına daha duyarlı yaklaşabilmemizi sağlayabilir.
+
+Bu farkındalıkla birlikte kendimize şu soruları sorabiliriz:
+
+- Sevgimi en çok hangi davranışlarla ifade ediyorum?
+- Hangi davranışlar bana sevildiğimi hissettiriyor?
+- Karşımdaki insan sevgisini nasıl ifade ediyor?
+- Onun sevgiyi deneyimleme biçimine ne kadar alan açıyorum?
+
+Bu sorulara verdiğimiz yanıtlar, sevgiyi kendi alışkanlıklarımızın sınırlarından çıkararak daha bilinçli bir ilişki deneyimine dönüştürmemize yardımcı olabilir.
+
+Elbette sevgi, sağlıksız davranışları kabul etmek ya da kendi sınırlarımızdan vazgeçmek anlamına gelmez. Mizaç farklılıklarını anlamak da incitici davranışları haklı çıkarmak için kullanılmamalıdır.
+
+Sağlıklı bir ilişkinin temelinde karşılıklı saygı, güven, sorumluluk ve bireysel farklılıklara alan açabilmek vardır.
+
+## Sevgi Bir Duygudan Daha Fazlasıdır
+
+Sevginin anatomisini anlamak, yalnızca ne hissettiğimizi değil, hissettiklerimizi nasıl ifade ettiğimizi ve bu ifadelerin karşımızdaki insanın dünyasında nasıl bir anlam kazandığını da fark etmektir.
+
+İnsanları kendi sevme biçimimize göre değerlendirmek yerine onların sevgi dünyasını anlamaya çalıştığımızda, ilişkilerimizde karşılıklı anlayışa ve daha derin bir yakınlığa alan açabiliriz.
+
+Sevgiyi anlamak, farklılıkları ortadan kaldırmak değil; o farklılıkların içinde birbirimize ulaşabilmenin yollarını keşfetmektir.
+
+Çünkü sevginin varlığı kadar, karşı tarafa ulaşabilmesi de önemlidir.
+
+## Kaynakça
+
+Sternberg, R. J. (1986). A triangular theory of love. *Psychological Review, 93*(2), 119–135. https://doi.org/10.1037/0033-295X.93.2.119`,
     },
 ];
 
