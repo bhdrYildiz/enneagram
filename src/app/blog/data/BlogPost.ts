@@ -1204,6 +1204,212 @@ Sevgiyi anlamak, farklılıkları ortadan kaldırmak değil; o farklılıkların
 
 Sternberg, R. J. (1986). A triangular theory of love. *Psychological Review, 93*(2), 119–135. https://doi.org/10.1037/0033-295X.93.2.119`,
     },
+    {
+        slug: "bildiklerim-cogalirken-yasadiklarim-azaliyor",
+        title: "Bildiklerim Çoğalırken Yaşadıklarım Azalıyor",
+        excerpt: "Bazen insan, hayatı anlamaya çalışırken hayatın kendisini kaçırır.",
+        coverImage: "/blog7.jpg",
+        publishedAt: "2026-12-23",
+        author: "Büşra Atabey",
+        categories: ["İnsanın Saklı Cümlesi", "Kişisel Gelişim"],
+        tags: ["Enneagram", "Mizaç 5", "Kişisel Farkındalık"],
+        content: `# İnsanın Saklı Cümlesi
+
+*Her insanın içinde duyulmayı bekleyen bir cümle vardır.*
+
+Hiç bu kadar çok şey bilip de bu kadar az yaşadığımız bir dönem olmuş muydu?
+
+İlişkiler üzerine kitaplar okuyoruz ama sevdiklerimizle yeterince vakit geçirmiyoruz. Mutluluğun yollarını araştırıyor, huzur üzerine videolar izliyor, anda kalmanın önemini anlatan yazıları daha sonra okumak üzere kaydediyoruz.
+
+Hatta bazen kahvemiz soğuyana kadar, hayatın küçük anlarından nasıl keyif alabileceğimizi anlatan bir videoyu izliyoruz.
+
+Zihnimiz doluyor ama hayatımız aynı ölçüde zenginleşmiyor.
+
+İçimizde ise sessizce büyüyen bir cümle var:
+
+**“Bildiklerim çoğalırken yaşadıklarım azalıyor.”**
+
+## Bilmek Neden Bazen Yaşamanın Önüne Geçer?
+
+Bilmek insana güven verir. Belirsizlikleri azaltır, karşılaşabileceğimiz durumlara hazırlıklı olduğumuzu hissettirir. Yaşamak ise doğası gereği belirsizlikler barındırır.
+
+Bir insanı anlamakla onunla bağ kurmak, sevmeyi bilmekle sevgiyi hissettirmek, cesaret üzerine düşünmekle risk almak aynı şey değildir.
+
+Çünkü bilgi zihinsel bir hazırlık, deneyim ise hayatla doğrudan temas kurmaktır.
+
+Bazen yeterince hazır olmadığımızı düşünerek adım atmayı erteleriz. Bir kitap daha okumalı, biraz daha araştırmalı, şartların olgunlaşmasını beklemeliyizdir.
+
+Oysa hayat, bütün hazırlıklarımızın tamamlanmasını beklemez.
+
+## Enneagram Penceresinden: Bilginin Güvenli Alanı
+
+Enneagram yaklaşımında özellikle Mizaç 5, dünyayı gözlemleyerek, araştırarak ve anlamlandırarak kendini güvende hissetme eğilimindedir.
+
+Derin düşünme, analiz etme, merak ve bilgi edinme onun önemli zenginliklerindendir. Ancak bu özellikler dengeden uzaklaştığında bilgi, hayatla arasına koyduğu görünmez bir mesafeye dönüşebilir.
+
+İnsanları anlamak, onlarla duygusal yakınlık kurmaktan daha kolay gelebilir. Bir deneyimi bütün yönleriyle değerlendirmek, o deneyimin içine girmekten daha güvenli hissettirebilir.
+
+Elbette bu durum yalnızca Mizaç 5'e özgü değildir. Hepimiz kendi kaygılarımız, beklentilerimiz ve güvenlik arayışımız doğrultusunda hayatı erteleyebiliriz.
+
+Asıl mesele ne kadar bildiğimiz değil, bildiklerimizle nasıl bir hayat kurduğumuzdur.
+
+## Hayatın Seyircisi mi, Katılımcısı mı Oluyoruz?
+
+Denizin derinliğini, suyun sıcaklığını ve yüzme tekniklerini öğrenebiliriz. Fakat suya girmeden yüzmenin nasıl bir his olduğunu gerçekten deneyimleyemeyiz.
+
+Hayatın pek çok alanı da böyledir.
+
+Bazı duygular ancak hissedilerek, bazı ilişkiler emek verilerek, bazı gerçekler ise yanılarak öğrenilir.
+
+Her şeyi önceden anlamlandırmaya çalışmak, hayatın bizi şaşırtmasına izin vermemek anlamına da gelebilir.
+
+Üstelik insanın en güzel hatıraları, çoğu zaman en iyi planladığı değil, kendisini yaşamın akışına bırakabildiği anlardır.
+
+## Hayata Yaklaşmak İçin Bugün Ne Yapabilirsin?
+
+Kendine içtenlikle şu üç soruyu sor:
+
+- Bildiğim hâlde hayatıma taşıyamadığım neler var?
+- Hazır olmayı beklerken hangi deneyimleri erteliyorum?
+- Hayatı anlamaya ayırdığım zamanın ne kadarını yaşamaya ayırıyorum?
+
+Belki de bugün ihtiyacın olan şey yeni bir bilgi değil; zaten bildiğin bir şeyi hayata geçirmektir.
+
+Sevdiğin birini aramak, uzun zamandır ertelediğin bir adımı atmak ya da hiçbir şeyi analiz etmeden yaşadığın anın tadını çıkarmaktır.
+
+---
+
+**İnsanın saklı cümlesi:**
+
+*“Hayatı anlamak için o kadar çok düşündüm ki yaşamayı unuttuğumu fark edemedim.”*
+
+**Peki ya sen?**
+
+Unutma, hayatın zenginliği yalnızca zihninde biriktirdiklerinle değil, yaşamaya cesaret ettiklerinle anlam kazanır.`,
+    },    
+    {
+        slug: "hangi-mizac-hangi-mizacla-anlasir-romantik-iliskilerde-enneagram",
+        title: "Hangi Mizaç Hangi Mizaçla Anlaşır? Romantik İlişkilerde Enneagram",
+        excerpt: "Mizaçlar, alt tipler ve temel motivasyonlar romantik ilişkilerde sevgiyi ifade etme ve birbirimizi anlama biçimimizi nasıl etkiler?",
+        coverImage: "/blog8.jpeg",
+        publishedAt: "2026-12-23",
+        author: "Kübra Merve Marhan",
+        categories: ["Enneagram ve Mizaç", "İlişkiler"],
+        tags: ["Enneagram", "Romantik İlişkiler", "Mizaç", "Alt Tipler"],
+        content: `Enneagram eğitimlerinde konu romantik ilişkilere geldiğinde, mizaç analizi bir anda eş seçme rehberine dönüşebiliyor. Bekârlar hangi mizaçla evlenmeleri gerektiğini, evliler ise doğru mizaçla evlenip evlenmediklerini öğrenmek istiyor. Hatta yıllardır devam eden anlaşmazlıklarının sebebini eşlerinin mizaç numarasında arayanlar bile var.
+
+Mizaç 2, sevgisini göstermek için partnerine güzel bir sofra hazırlarken Mizaç 1, teşekkür etmeden önce masadaki eksikleri fark edebilir. Sevildiğini hissettirme çabasıyla her şeyin olması gerektiği gibi olmasına yönelik hassasiyet, aynı sofrada buluşabilir.
+
+Mizaç 2, partnerini mutlu etmek için onun ne yemek istediğini sorarken Mizaç 9, “Sen ne istersen” diyerek kararı ona bırakabilir. Her ikisi de karşısındakini düşünürken akşam yemeği hâlâ belirsizliğini koruyabilir.
+
+Enneagram'ın romantik ilişkilere katkısı, ideal eşin mizaç numarasını belirlemekten çok daha derin bir anlam taşır. İlişkinin dinamiklerini anlayabilmek için bireylerin temel motivasyonlarını, duygusal ihtiyaçlarını ve alt tip özelliklerini birlikte değerlendirmek gerekir.
+
+## Birbirimizi Seviyoruz Ama Aynı Şekilde Sevmiyoruz
+
+Sevgi ortak bir insani deneyimdir. Ancak sevgiyi ifade etme, hissetme ve anlamlandırma biçimimiz mizaç özelliklerimizden etkilenir.
+
+Mizaç 2 için partnerinin ihtiyaçlarıyla ilgilenmek doğal bir sevgi ifadesiyken Mizaç 5 için partnerinin kişisel alanına saygı duymak aynı anlamı taşıyabilir. Mizaç 2 birlikte daha fazla zaman geçirmek istediğinde duygusal bağını güçlendirmeye çalışıyor olabilir. Mizaç 5'in yalnız kalma ihtiyacı ise sevgisinin azalmasından değil, kendi iç dünyasını düzenleme arzusundan kaynaklanabilir.
+
+Bu farklılık anlaşılmadığında oldukça tanıdık bir diyalog ortaya çıkar:
+
+— Artık benimle eskisi kadar ilgilenmiyorsun.
+
+— Ama bütün hafta sonunu birlikte geçirdik.
+
+Her iki taraf da sevgisini kendi doğasına uygun şekilde yaşamaktadır. Ancak sevginin ifade ediliş biçimi ile karşı tarafta oluşturduğu anlam her zaman örtüşmeyebilir.
+
+Psikolojide duygusal yakınlık üzerine yapılan çalışmalar, bireyin partneri tarafından anlaşıldığını ve önemsendiğini hissetmesinin ilişkinin gelişimindeki önemini vurgulamaktadır (Laurenceau ve ark., 1998).
+
+Mizaç farkındalığı, sevginin farklı ifade biçimlerini tanımamıza ve partnerimizin davranışlarını daha sağlıklı değerlendirmemize yardımcı olabilir.
+
+## Zıt Kutuplar Gerçekten Birbirini Çeker mi?
+
+Romantik ilişkilerin başlangıcında bireyin kendi yaşamında daha az deneyimlediği özellikleri partnerinde çekici bulması mümkündür.
+
+Mizaç 1'in düzenli ve planlı yaşamına Mizaç 7'nin spontane yaklaşımı heyecan katabilir. Mizaç 7 de Mizaç 1'in sorumluluk sahibi ve tutarlı duruşundan etkilenebilir.
+
+İlişkinin ilerleyen dönemlerinde başlangıçta çekici bulunan özellikler, anlaşmazlık konusu hâline gelebilir.
+
+İlk zamanlarda özgür ruhlu olarak tanımlanan partner, birkaç yıl sonra plansız olmakla eleştirilebilir. Güven veren düzenli yaşam anlayışı ise zamanla fazla kuralcı bulunabilir.
+
+İlişkinin başında duyulan “Yanında hayat çok eğlenceli” cümlesi, bir süre sonra “Bir kere de önceden plan yapsak olmaz mı?” şeklinde karşımıza çıkabilir.
+
+Burada değişen her zaman bireyin mizaç özellikleri değildir. İlişkinin gelişen ihtiyaçları, beklentileri ve davranışlara yüklenen anlamlar da değişmektedir.
+
+Enneagram farkındalığı, başlangıçta çekici bulduğumuz farklılıkları zaman içerisinde bir çatışma unsuruna dönüştürmeden yönetebilmemize katkı sağlayabilir.
+
+## Ana Mizaç Aynı, Beklentiler Farklı: Alt Tipler
+
+Romantik ilişkilerde sıklıkla gözden kaçırılan konulardan biri alt tiplerdir. Ana mizaç bireyin temel motivasyonunu anlamlandırırken alt tip, bu motivasyonun hangi yaşam alanında yoğunlaştığına ilişkin daha ayrıntılı bir bakış sunar.
+
+Enneagram modelinde kendini koruma (SP), sosyal (SO) ve birebir (SX) olmak üzere üç temel içgüdüsel yönelim bulunur. Dokuz ana mizacın bu yönelimlerle birleşmesi sonucunda 27 farklı alt tip tanımlanır.
+
+Kendini koruma yönelimi baskın olan bir birey için güzel bir hafta sonu; evde dinlenmek, sevdiği bir yemeği hazırlamak ve yaşamın telaşından uzaklaşmak olabilir.
+
+Sosyal yönelimi baskın olan partner, aynı hafta sonunu arkadaşlarla buluşarak, aile ziyaretleri yaparak veya ortak bir etkinliğe katılarak değerlendirmek isteyebilir.
+
+Birebir yönelimi baskın olan partner ise baş başa geçirilen, duygusal paylaşımın ve yakınlığın yoğun olduğu bir zaman dilimini tercih edebilir.
+
+Ortak amaç keyifli vakit geçirmektir. Ancak hafta sonu programının hazırlanması küçük çaplı bir diplomasi gerektirebilir.
+
+Alt tipler; tatil tercihlerinden sosyal yaşama, maddi kaynakların kullanımından fiziksel ve duygusal yakınlığa kadar pek çok konuda bireyin önceliklerini anlamlandırmaya yardımcı olur.
+
+Aynı ana mizaca sahip iki insanın romantik ilişkiden beklentilerinin farklılaşması da bu çerçevede değerlendirilebilir. Bu nedenle yalnızca ana mizaca bakarak ilişki uyumuna dair bir değerlendirme yapmak yeterli değildir.
+
+## İlişkide Asıl Aradığımız Şey: Temel Motivasyonlarımız
+
+Romantik ilişkilerde yaşanan anlaşmazlıkların görünen konusu ile altında yatan psikolojik ihtiyaç her zaman aynı değildir.
+
+Mizaç 6'nın gelecek hakkında sık sık konuşması güven arayışıyla, Mizaç 3'ün başarılarının fark edilmesini istemesi değerli hissetme ihtiyacıyla, Mizaç 4'ün duygusal paylaşıma verdiği önem anlaşılma arzusuyla ilişkili olabilir.
+
+Mizaç 8'in kontrolü elinde tutma eğiliminin altında savunmasız kalmaktan kaçınma, Mizaç 9'un tartışmalardan uzak durma eğiliminde ise içsel huzurunu koruma motivasyonu bulunabilir.
+
+Deci ve Ryan tarafından geliştirilen Öz Belirleme Kuramı, insanın psikolojik iyi oluşunda özerklik, yeterlilik ve ilişkilenme ihtiyaçlarının önemini vurgular. Bu ihtiyaçların romantik ilişkiler içerisinde karşılanması, ilişki doyumu ve bireysel iyi oluşla yakından ilişkilidir (Patrick ve ark., 2007).
+
+Enneagram yaklaşımı da bireyin temel motivasyonlarını fark etmesine ve bu motivasyonların ilişki içerisindeki davranışlarına nasıl yansıdığını değerlendirmesine yardımcı olur.
+
+Motivasyonlarımızın farkında olmadığımızda kişisel beklentilerimizi ilişkinin değişmez kuralları hâline getirebiliriz. Partnerimizin sevgisini kendi beklentilerimiz üzerinden ölçmeye başlayabilir, farklı davranış biçimlerini ilgisizlik veya anlayışsızlık olarak yorumlayabiliriz.
+
+Elbette mizaç bilgisi, incitici davranışları haklı çıkarmanın bir yolu değildir. Bir davranışın altında yatan motivasyonu anlamak, o davranışın sorumluluğunu ortadan kaldırmaz.
+
+“Benim mizacım böyle.” cümlesi, kişisel gelişimin son noktası değil, başlangıcı olmalıdır.
+
+## Enneagram Bir İlişkinin Geleceğini Öngörebilir mi?
+
+Enneagram, romantik ilişkilerde ortaya çıkabilecek hassasiyetlerin, iletişim farklılıklarının, güçlü yönlerin ve karşılıklı beklentilerin değerlendirilmesine yardımcı olabilir.
+
+Ancak iki insanın yalnızca mizaç ve alt tip bilgilerine dayanarak mutlu olup olmayacağını söylemek mümkün değildir.
+
+Bağlanma biçimleri, duygusal olgunluk, aile deneyimleri, kültürel değerler, yaşam koşulları ve çatışma çözme becerileri de ilişkinin gelişiminde önemli bir yere sahiptir.
+
+Hazan ve Shaver'ın (1987) romantik ilişkiler üzerine gerçekleştirdikleri çalışmalar, bireyin yakın ilişkilerdeki güven ve duygusal bağlılık deneyimlerinin bağlanma örüntüleriyle ilişkisini ortaya koymaktadır.
+
+Aynı mizaca ve alt tipe sahip iki birey, geçmiş yaşam deneyimleri ve geliştirdikleri ilişki becerileri bakımından farklılık gösterebilir.
+
+Enneagram üzerine gerçekleştirilen sistematik araştırmalar da modelin geçerliliği ve güvenilirliği konusunda farklı bulgular bulunduğunu, özellikle kuramın ayrıntılı yapılarının daha kapsamlı araştırılmasına ihtiyaç duyulduğunu göstermektedir (Hook ve ark., 2021).
+
+Dolayısıyla Enneagram'ın romantik ilişkilerdeki değeri, eş seçimini belirleyen bir uyumluluk tablosu sunmasından değil; bireysel farklılıkların, psikolojik ihtiyaçların ve temel motivasyonların anlaşılmasına katkı sağlamasından gelir.
+
+## Mizaç Uyumu Değil, İlişki Olgunluğu
+
+İnsan, mizacından ibaret değildir. Kendi eğilimlerini fark edebilme, duygularını düzenleyebilme, davranışlarının sorumluluğunu üstlenebilme ve farklılıklara alan açabilme kapasitesine sahiptir.
+
+Benzer mizaç özellikleri ilişkinin bazı alanlarında doğal bir uyum oluşturabilir. Farklı mizaç özellikleri ise bireylerin birbirlerinden öğrenmelerine ve gelişmelerine imkân sağlayabilir.
+
+Sağlıklı bir romantik ilişki, partnerimizi kendi mizaç özelliklerimize uygun bir insana dönüştürmeye çalışmadan onun bireyselliğine saygı duyabilmeyi gerektirir.
+
+Sevgi, farklılıkların ortadan kalkmasını gerektirmez. Ortak bir yaşam kurabilmek, her iki insanın da kendi doğasını koruyarak ilişkinin sorumluluğunu paylaşabilmesiyle mümkündür.
+
+Çünkü romantik ilişkilerde önemli olan, doğru mizaç numarasını bulmaktan çok, birlikte olduğumuz insanın dünyasını tanıyabilmek ve o dünyada sevgiyle yer açabilmektir.
+
+## Kaynakça
+
+- Hazan, C. & Shaver, P. (1987). Romantic Love Conceptualized as an Attachment Process. Journal of Personality and Social Psychology, 52(3), 511–524.
+- Laurenceau, J. P., Barrett, L. F. & Pietromonaco, P. R. (1998). Intimacy as an Interpersonal Process. Journal of Personality and Social Psychology, 74(5), 1238–1251.
+- Patrick, H., Knee, C. R., Canevello, A. & Lonsbary, C. (2007). The Role of Need Fulfillment in Relationship Functioning and Well-Being. Journal of Personality and Social Psychology, 92(3), 434–457.
+- Hook, J. N. ve ark. (2021). The Enneagram: A Systematic Review of the Literature and Directions for Future Research. Journal of Clinical Psychology, 77(4), 865–883.
+- The Narrative Enneagram. Instincts and Subtypes.`,
+    },
 ];
 
 export function getAllBlogPosts() {
