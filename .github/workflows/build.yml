@@ -1,0 +1,36 @@
+name: Next.js Build
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Projeyi al
+        uses: actions/checkout@v7
+
+      - name: Node.js kur
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Bağımlılıkları kur
+        run: npm ci
+
+      - name: Siteyi derle
+        run: npm run build
+
+      - name: Site dosyalarını paketle
+        uses: actions/upload-artifact@v7
+        with:
+          name: guzelnet-site
+          path: out/
+          if-no-files-found: error
